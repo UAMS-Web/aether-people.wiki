@@ -1,4 +1,4 @@
-Written against v0.10.0.
+Written against v0.11.0.
 
 The add-on boots without a host binding, and refuses a missing one by name the first time it is needed. This page lists what the host application supplies. The decision behind it is recorded in the [decision log](https://github.com/UAMS-Web/aether-people/blob/main/docs/DECISIONS.md).
 
@@ -15,6 +15,8 @@ All contracts are in `UAMSWeb\Aether\People\Contracts`.
 `OrganizationDisplayName` and `DepartmentHubRoster` are not host contracts: the add-on owns the `organizations` collection, so it binds them to `OrganizationPublicLabelService` and `DepartmentHubPeopleRoster` itself, and a host supplies neither. For the same reason it binds the `uams-web/aether-shared` hub contracts, `DepartmentHubOrganizationLookup` to the hub resolver and `DepartmentHubPeopleLookup` to `DepartmentHubPeopleRoster`, so the posts add-on reads the hub without requiring this one. The hub resolver reads the `department_organization` field of the `uams_multisite_settings` global set, so a site with no such global is no hub and the academic and institutional lenses stay dormant on it.
 
 `PublicationCitations` is bound with `bindIf`, so the host's own binding replaces the add-on's refusing default. The add-on binds `EntryPolicy` to its `ScopedEntryPolicy`.
+
+The add-on registers `PersonEntry` as the entry class of the `people` collection, under the handle `people.collection` names, on the `uams-web/aether-shared` `EntryClassRegistry`. A host that builds each collection's entries from that registry builds `people` entries as `PersonEntry` without registering the class itself.
 
 `MissingHostBindingException` reads: "The add-on needs a host binding for `<contract>`, and none is bound. Bind it in the host."
 
