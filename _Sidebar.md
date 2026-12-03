@@ -24,7 +24,6 @@
 *   [Tags and modifiers](Tags-and-modifiers)
 *   [Computed fields](Computed-fields)
 *   [Control Panel tools](Control-Panel-tools)
-*   [Find a Doc API](Find-a-Doc-API)
 *   [Blueprints and fieldsets](Blueprints-and-fieldsets)
 *   [Host bindings](Host-bindings)
 *   [README](https://github.com/UAMS-Web/aether-people#readme)
