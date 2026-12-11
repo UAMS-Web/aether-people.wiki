@@ -3,7 +3,7 @@ One page per area of the add-on. Each opens with what the area is for and lists 
 | Page | Area |
 | --- | --- |
 | [Configuration](Configuration) | Every config key and environment variable. |
-| [Lenses](Lenses) | The five lenses, their routes, gates and templates. |
+| [Lenses](Lenses) | Profile lenses, their routes and the contact card download. |
 | [Fieldtypes](Fieldtypes) | `person_name`, `person_name_display_format`, `text_phonetic_pair`, `role_title` and `isco_08`. |
 | [Tags and modifiers](Tags-and-modifiers) | The `people_lens_url` tag, two modifiers and a query scope. |
 | [Computed fields](Computed-fields) | Every computed field on `people`, and how eligibility stays current. |
