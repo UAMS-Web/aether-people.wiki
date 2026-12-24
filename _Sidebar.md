@@ -9,6 +9,7 @@
 
 *   [Merging duplicate people](Merging-duplicate-people)
 *   [Reviewing gender overrides](Reviewing-gender-overrides)
+*   [Reviewing free-text fields of study](Reviewing-free-text-fields-of-study)
 *   [Limiting an editor to their organizations](Limiting-an-editor-to-their-organizations)
 
 **Troubleshooting**
